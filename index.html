@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Connect Study Buddy</title>
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;line-height:1.5}aiconnect-chat{display:block;height:520px;border:1px solid #ddd;border-radius:12px}</style>
+<script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect/dist/web-components.global.js"></script>
+</head>
+<body>
+<h1>AI Connect Study Buddy</h1>
+<p>Ask for an explanation, a worked example, or practice questions. This page uses TensorPass AI Connect, so answers run on your own connected AI account rather than a site API key.</p>
+<ul><li>Explain a topic in simple terms</li><li>Turn notes into flashcards</li><li>Quiz me one question at a time</li></ul>
+<aiconnect-chat app-name="AI Connect Study Buddy" placeholder="What are we studying today?" system-prompt="You are a patient study buddy. Explain step by step, check understanding, and offer one practice question at a time."></aiconnect-chat>
+<p><small>Built with <a href="https://github.com/tensorpass/aiconnect">tensorpass/aiconnect</a>. Connect with the AI Wallet extension or TensorPass app if prompted.</small></p>
+</body>
+</html>
